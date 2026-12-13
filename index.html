@@ -12,6 +12,7 @@
 @font-face{font-family:Jost;src:url(fonts/jost-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2");font-weight:500 700;font-display:swap}
 @font-face{font-family:"Homemade Apple";src:url(fonts/homemade-apple-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+
 </style>
 <style>
 /* VOICE: warm, personal, a little boho — a family home that raises puppies, not a kennel
@@ -136,7 +137,7 @@ header{position:relative;z-index:20;background:color-mix(in srgb,var(--bg) 92%,t
     <button class="menu" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
     <div class="links" id="links">
       <a href="#home">Home</a>
-      <div class="dd"><button class="ddb" aria-haspopup="true">Puppies</button><div class="ddm"><a href="#puppies">Available puppies</a><a href="#quick">Quick adoptions</a><a href="#process">Adoption process</a><a href="#pricing">Pricing</a></div></div>
+      <div class="dd"><button class="ddb" aria-haspopup="true">Puppies</button><div class="ddm"><a href="#puppies">Available puppies</a><a href="#quick">Quick adoptions</a><a href="#upcoming">Upcoming litters</a><a href="#past-litters">Previous puppies</a><a href="#process">Adoption process</a><a href="#pricing">Pricing</a></div></div>
       <a href="#our-dogs">Our dogs</a>
       <div class="dd"><button class="ddb" aria-haspopup="true">Programs</button><div class="ddm"><a href="#guardian">Guardian program</a><a href="#training">Puppy training</a><a href="#stud">Stud services</a></div></div>
       <div class="dd"><button class="ddb" aria-haspopup="true">About</button><div class="ddm"><a href="#about">Our story</a><a href="#families">Our families</a><a href="#faq">FAQ</a></div></div>
@@ -189,8 +190,32 @@ header{position:relative;z-index:20;background:color-mix(in srgb,var(--bg) 92%,t
 .letter{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(26px,5vw,56px);max-width:860px;margin:0 auto;position:relative}
 .letter .sig{font-family:"Homemade Apple",cursive;font-size:24px;color:var(--honey)}
 .letter .spr{position:absolute;right:clamp(18px,4vw,48px);top:clamp(22px,4vw,44px);height:clamp(80px,12vw,130px);color:var(--honey)}
+@media(min-width:701px){
+.hero.hero-light{flex-direction:column-reverse;justify-content:flex-end;align-items:stretch;min-height:0;padding:clamp(28px,3vw,48px) 0 0;background:#e9e9e9;color:var(--ink)}
+.hero.hero-light::before{display:none}
+.hero.hero-light picture{display:block;width:100%}
+.hero.hero-light .herobg{position:static;display:block;width:100%;height:31vw;max-height:600px;object-fit:cover;object-position:50% 55%;filter:none;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 24%);mask-image:linear-gradient(180deg,transparent 0,#000 24%);margin-top:-13vw;position:relative;z-index:-1}
+.hero.hero-light .copy{max-width:860px;margin:0 auto;text-align:center}
+.hero.hero-light h1{color:var(--ink);font-size:clamp(40px,4.4vw,68px)}.hero.hero-light h1 em{color:var(--honey)}
+.hero.hero-light .script.hand{color:var(--honey)}
+.hero.hero-light p{color:var(--soft);max-width:660px;margin-inline:auto}
+.hero.hero-light .cta{justify-content:center}
+.hero.hero-light .btn{background:var(--ink);color:#fdfbf7}
+.hero.hero-light .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}}
+
+.hero.hero-basket{background:#eceae6;color:var(--ink);align-items:center;padding-top:clamp(40px,5vw,72px);padding-bottom:clamp(40px,5vw,72px);min-height:min(76vh,700px)}
+.hero.hero-basket::before{display:none}
+.hero.hero-basket .herobg{left:auto;right:0;width:38%;filter:none;object-position:50% 100%;border-radius:0}
+.hero.hero-basket .copy{max-width:min(600px,56%)}
+.hero.hero-basket h1{color:var(--ink)}.hero.hero-basket h1 em{color:var(--honey)}.hero.hero-basket .script.hand{color:var(--honey)}
+.hero.hero-basket p{color:var(--soft)}.hero.hero-basket .btn{background:var(--ink);color:#fdfbf7}.hero.hero-basket .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+@media(max-width:700px){.hero.hero-basket{flex-direction:column-reverse;justify-content:flex-end;align-items:stretch;min-height:0;padding-top:32px;padding-bottom:0}
+.hero.hero-basket::before{display:none}
+.hero.hero-basket picture{display:block;overflow:visible}
+.hero.hero-basket .herobg{position:relative;inset:auto;z-index:-1;width:108vw;max-width:none;margin-left:calc(50% - 54vw);height:auto;aspect-ratio:1/1.2;object-fit:cover;object-position:50% 100%;margin-top:-36vw;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 30%);mask-image:linear-gradient(180deg,transparent 0,#000 30%)}
+.hero.hero-basket .copy{max-width:none}}
 </style>
-<div class="band hero"><picture><source media="(max-width:700px)" srcset="img/hero-fire-tall5.jpg"><img class="herobg" src="img/hero-fire6.jpg" alt="A row of sleeping newborn doodle puppies on a blanket-lined basket in front of the fireplace"></picture><div class="wrap">
+<div class="band hero hero-basket"><picture><img class="herobg" src="img/hero-basket-wide.jpg" alt="Nine sleeping newborn doodle puppies peeking over the edge of a woven basket"></picture><div class="wrap">
   <div class="copy">
     <span class="script hand">cuddled, carried and loved every day</span>
     <h1>Doodle puppies raised in our <em>family home</em></h1>
@@ -221,22 +246,7 @@ header{position:relative;z-index:20;background:color-mix(in srgb,var(--bg) 92%,t
 
 </div></div>
 
-<div class="band"><div class="wrap split">
-  <!-- Our own photo for now; swap in a real go-home bundle photo when we have one -->
-  <img src="img/gallery/g18.jpg" alt="A doodle puppy tucked into a cozy basket with a knit blanket" loading="lazy" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:20px">
-  <div>
-    <span class="script">what comes home with your puppy</span>
-    <h2>A go-home bundle</h2>
-    <ul class="ticks">
-      <li>Vet health check, age-appropriate vaccines and deworming</li>
-      <li>Microchip, registered to your family</li>
-      <li>1-year health guarantee in writing</li>
-      <li>Starter food, a blanket that smells like mom, and a favorite toy</li>
-      <li>Crate and potty-training head start</li>
-    </ul>
-    <a class="arrow" href="#pricing">See pricing and what's included →</a>
-  </div>
-</div></div>
+
 
 <div class="band" style="padding-top:0"><div class="wrap">
   <style>
@@ -289,6 +299,17 @@ header{position:relative;z-index:20;background:color-mix(in srgb,var(--bg) 92%,t
 .filters{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 26px}
 .chip{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:500 15px Jost;cursor:pointer}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.breeds{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;max-width:620px;margin:0 auto 22px;padding:6px;background:var(--peach);border-radius:999px}
+.breeds button{min-height:50px;border:0;border-radius:999px;background:transparent;color:var(--ink);font:500 clamp(15px,1.6vw,18px) Fraunces,serif;cursor:pointer;transition:background .2s,box-shadow .2s}
+.breeds button:hover{background:rgba(255,255,255,.45)}
+.breeds button[aria-pressed=true]{background:var(--card);box-shadow:0 4px 14px -8px rgba(47,58,42,.45);color:var(--honey)}
+.filters{justify-content:center}
+.bwhy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(18px,3vw,40px);align-items:start;background:var(--peach);border-radius:28px;padding:clamp(22px,3.5vw,40px);margin:0 0 26px}
+.bwhy[hidden]{display:none}.bwhy h2{margin:.1em 0 .3em}.bwhy>div>p{margin:0}
+.btraits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.btraits div{background:var(--card);border-radius:18px;padding:16px 18px}.btraits h3{font-size:19px;margin:0 0 4px}.btraits p{margin:0;font-size:14.5px;line-height:1.5}
+@media(max-width:860px){.bwhy{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.btraits{grid-template-columns:minmax(0,1fr)}}
+
 .pups{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:24px}
 .pup{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:14px 14px 22px;display:flex;flex-direction:column}
 .pup .arch{aspect-ratio:4/5}
@@ -300,15 +321,18 @@ header{position:relative;z-index:20;background:color-mix(in srgb,var(--bg) 92%,t
 .pup .row{display:flex;justify-content:space-between;align-items:center;margin:auto 6px 0;gap:10px;flex-wrap:wrap}
 .tag{font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px;background:var(--sage);white-space:nowrap}
 .tag.res{background:var(--peach)}
-.empty{padding:40px;text-align:center;border:1.5px dashed var(--line);border-radius:22px}
+.empty{grid-column:1/-1;padding:40px;text-align:center;border:1.5px dashed var(--line);border-radius:22px}
 </style>
 <div class="band phead"><div class="wrap">
-  <span class="script">come meet the babies</span>
+  <span class="script">fresh from the whelping box</span>
   <h1>Available puppies</h1>
   <p>Puppies are matched in application order. Quick adoptions are puppies ready to go home now.</p>
 </div></div>
-<div class="band" style="padding-bottom:0"><div class="wrap">
+<div class="band"><div class="wrap">
+  <div class="breeds" role="group" aria-label="Choose a breed" id="breeds"></div>
+  <div class="filters" role="group" aria-label="Filter puppies by size" id="filters"></div>
   <style>
+  .litter[hidden]{display:none}
   .litter{display:flex;align-items:center;gap:clamp(12px,3vw,32px);flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(18px,3vw,32px)}
   .litter .intro{flex:1 1 240px}.litter .intro h2{margin-bottom:.2em}.litter .intro p{margin:0}
   .lp{display:flex;align-items:flex-start;gap:clamp(10px,2vw,22px);flex:0 1 auto}
@@ -319,29 +343,88 @@ header{position:relative;z-index:20;background:color-mix(in srgb,var(--bg) 92%,t
   .lpar h3{font-size:22px;margin:10px 0 0}.lpar span{display:block;font-size:14px;line-height:1.4;color:var(--soft)}
   .lp .x{font:400 30px/1 "Homemade Apple",cursive;color:var(--honey);margin-top:calc(clamp(120px,16vw,170px)*.625 - 15px)}
   </style>
-  <div class="litter">
-    <div class="intro"><span class="script">meet the parents</span><h2>This litter's mom &amp; dad</h2><p>Every puppy here comes from these two family dogs.</p></div>
+  <div class="bwhy" id="why-cp" hidden>
+    <div><span class="script">why families love them</span><h2>Why a cavapoo?</h2><p>Cavapoos are a mix of the Cavalier King Charles Spaniel and the poodle. They pair the cavalier’s sweet, gentle heart with the poodle’s smarts and soft, low-shedding coat, all in a small, cuddly package.</p></div>
+    <div class="btraits"><div><h3>Made for snuggles</h3><p>Cavaliers were bred to be companions, and cavapoos love nothing more than being close to their people.</p></div><div><h3>Gentle with everyone</h3><p>Their soft, easygoing nature makes them a sweet fit for kids, grandparents and first-time owners.</p></div><div><h3>Small and adaptable</h3><p>They’re just as happy in an apartment as a house with a yard, and easy to bring along wherever you go.</p></div><div><h3>Smart and low-shedding</h3><p>The poodle side makes them quick to learn and gives them a soft coat that sheds very little.</p></div></div>
+  </div>
+  <div class="bwhy" id="why-gd" hidden>
+    <div><span class="script">why families love them</span><h2>Why a goldendoodle?</h2><p>Goldendoodles are a mix of the golden retriever and the poodle. They bring together the golden’s loyal, happy-go-lucky personality and the poodle’s intelligence and low-shedding coat.</p></div>
+    <div class="btraits"><div><h3>The ultimate family dog</h3><p>Friendly, patient and playful, goldendoodles fit right into busy homes with kids.</p></div><div><h3>Smart and eager to please</h3><p>Both parent breeds are known for being trainable, so they pick up good manners quickly.</p></div><div><h3>A retriever at heart</h3><p>Their golden retriever side loves a game of fetch, a swim at the lake or a hike, then curling up loyally at your feet.</p></div><div><h3>Low-shedding coats</h3><p>Their soft, wavy or curly coats shed very little, so there’s less fur around the house.</p></div></div>
+  </div>
+  <div class="litter" id="litter-cp" style="margin-bottom:26px" hidden>
+    <div class="intro"><span class="script">meet the parents</span><h2>Our upcoming cavapoo litter</h2><p>Dixie and Augustus are expecting cavapoo puppies in late January 2027, if Dixie is confirmed pregnant.</p><p style="margin-top:10px">Augustus, "Auggie" for short, is named after Caesar Augustus. He's a tiny 4.2 lb multigenerational cavapoo with a soft, wavy coat. At 36.5% cavalier, he's known for gorgeous blenheim puppies, a look we've wanted in our program for a long time. <a href="#apply">Join the waitlist</a> to hear first.</p></div>
+    <div class="lp">
+      <a class="lpar" href="#our-dogs" style="text-decoration:none"><div class="arch" style="background:var(--peach)"><img src="img/dixie.jpg?v=2" alt="Dixie, this litter's mom"></div><h3>Dixie</h3><span>Mom<br>Poodle</span></a>
+      <span class="x" aria-hidden="true">&amp;</span>
+      <div class="lpar"><div class="arch" style="background:var(--sage)"><img src="img/augustus.jpg?v=2" alt="Augustus, this litter's dad, a red and white cavapoo"></div><h3>Augustus</h3><span>Dad<br>4.2 lb cavapoo</span></div>
+    </div>
+  </div>
+  <div class="litter" id="litter-gd" style="margin-bottom:26px">
+    <div class="intro"><span class="script">meet the parents</span><h2>Our goldendoodle litter</h2><p>These goldendoodle puppies come from Charlie and Copper, two of our family dogs.</p></div>
     <div class="lp">
       <a class="lpar" href="#our-dogs" style="text-decoration:none"><div class="arch" style="background:var(--peach)"><img src="img/charlie.jpg?v=5" alt="Charlie, this litter's mom" style="object-position:50% 50%"></div><h3>Charlie</h3><span>Mom</span></a>
       <span class="x" aria-hidden="true">&amp;</span>
       <div class="lpar"><div class="arch" style="background:var(--lav)"><img src="img/copper.jpg?v=2" alt="Copper, this litter's dad, a red and white doodle sitting in the grass"></div><h3>Copper</h3><span>Dad<br>Frosted Goldendoodles</span></div>
     </div>
   </div>
-</div></div>
-<div class="band"><div class="wrap">
-  <div class="filters" role="group" aria-label="Filter puppies" id="filters"></div>
+
   <div class="pups" id="pups"></div>
   <p class="note" style="margin-top:18px">Sample litter shown — swap in your own puppies, photos and prices.</p>
 </div></div>
-<div class="band" style="background:var(--sage)"><div class="wrap">
+</section>
+
+<!-- ============ UPCOMING LITTERS ============ -->
+<section class="page" id="p-upcoming">
+<style>
+.ulits{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-top:24px}
+.ulit{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px}
+.ulit img{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:none}
+.ulit h3{font-size:22px;margin:0 0 4px}
+.ulab{display:block;font:600 11.5px Jost;letter-spacing:.14em;text-transform:uppercase;color:var(--honey)}
+.ulit b{font-weight:500}
+.ulit .breed{display:inline-block;margin-top:6px;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--sage)}
+</style>
+<div class="band" style="background:var(--peach);text-align:center"><div class="wrap">
   <span class="script">coming soon</span>
-  <h2>Upcoming litters</h2>
-  <p>Our next planned pairings will be posted here with expected due dates. Families on our waitlist hear about every new litter first.</p>
-  <img src="img/pups-row.jpg" alt="A row of sleeping newborn doodle puppies tucked under a cream blanket" style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:50% 45%;border-radius:22px;margin-top:18px">
-  <div style="background:var(--card);border-radius:24px;padding:clamp(18px,3vw,30px);display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-top:18px">
-    <div><h3 style="margin:0">No upcoming litters posted yet</h3><p style="margin:4px 0 0;color:var(--soft)">Join the waitlist and we'll reach out as soon as one is planned.</p></div>
-    <a class="btn" href="#apply" data-topic="Puppy application">Join the waitlist →</a>
-  </div>
+  <h1>Upcoming <em>litters</em></h1>
+  <p style="margin-inline:auto">Here's what's on the way and who's planned next. Families on our waitlist hear about every new litter first.</p>
+  <a class="btn" href="#apply" data-topic="Puppy application">Join the waitlist →</a>
+</div></div>
+<div class="band"><div class="wrap">
+  <img src="img/pups-row.jpg" alt="A row of sleeping newborn doodle puppies tucked under a cream blanket" style="display:block;width:100%;aspect-ratio:2.4/1;object-fit:cover;object-position:50% 45%;border-radius:22px">
+  <div class="ulits"><div class="ulit"><img src="img/ollie.jpg?v=5" alt="Ollie" loading="lazy"><div><h3>Ollie</h3><span class="ulab">Puppies due</span><b>Mid-December 2026</b></div></div><div class="ulit"><img src="img/dixie.jpg?v=2" alt="Dixie" loading="lazy"><div><h3>Dixie</h3><span class="ulab">Puppies due</span><b>Late January 2027</b><br><span class="breed">Cavapoo litter</span></div></div><div class="ulit"><img src="img/willow.jpg" alt="Willow" loading="lazy"><div><h3>Willow</h3><span class="ulab">Expected to be bred</span><b>December 2026</b></div></div><div class="ulit"><img src="img/freddie.jpg?v=5" alt="Freddie" loading="lazy"><div><h3>Freddie</h3><span class="ulab">Expected to be bred</span><b>February 2027</b></div></div><div class="ulit"><img src="img/millie-mae.jpg?v=2" alt="Millie Mae" loading="lazy"><div><h3>Millie Mae</h3><span class="ulab">Expected to be bred</span><b>March 2027</b></div></div><div class="ulit"><img src="img/charlie.jpg?v=5" alt="Charlie" loading="lazy"><div><h3>Charlie</h3><span class="ulab">Expected to be bred</span><b>Around March 2027</b></div></div><div class="ulit"><img src="img/dolly.jpg" alt="Dolly" loading="lazy"><div><h3>Dolly</h3><span class="ulab">Expected to be bred</span><b>July 2027</b></div></div></div>
+  <p style="color:var(--soft);font-size:14px;margin-top:18px">Dates are our best estimates and can shift with each mom's cycle.</p>
+</div></div>
+</section>
+
+<!-- ============ PAST LITTERS ============ -->
+<section class="page" id="p-past-litters">
+<style>
+.plbar{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 26px}
+.plbar select{width:auto;min-width:200px;min-height:44px;padding:0 40px 0 18px;border-radius:999px;border:1.5px solid var(--ink);background:var(--card);font:500 15px Jost;color:var(--ink)}
+.mg{margin:0 0 48px}.mgh{display:flex;align-items:center;gap:16px;margin:0 0 18px}.mgh img{width:72px;height:72px;border-radius:50%;object-fit:cover}.mgh h2{margin:0;font-size:clamp(26px,3vw,34px)}.mgg{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px;grid-auto-flow:dense}.mgg figure{margin:0;border-radius:18px;overflow:hidden;background:var(--peach);aspect-ratio:4/5}.mgg figure.more{display:none}.mg.open .mgg figure.more{display:block}.mgmore{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px;margin-top:24px}.btn.mgwait{font-size:17px;padding:18px 34px;box-shadow:0 14px 30px -14px rgba(154,90,60,.55);background:var(--honey);color:#fdfbf7}.btn.mgwait:hover{filter:brightness(1.07)}
+.mgg figure.wide{grid-column:span 2;aspect-ratio:auto}.mgg img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s}.mgg figure:hover img{transform:scale(1.04)}.pls{display:block;grid-template-columns:minmax(0,1fr);gap:28px;max-width:900px;margin:0 auto}.pl .ph{aspect-ratio:3/2}.plg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));max-width:620px;gap:14px;margin-top:16px}.plg figure{margin:0}.plg img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:16px}.plg figcaption{font-size:13px;color:var(--soft);text-align:center;margin-top:6px}@media(max-width:560px){.plg{grid-template-columns:minmax(0,1fr)}}
+.pl{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.pl .ph{aspect-ratio:2/1;background:var(--peach);position:relative}
+.pl .ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.pl .ph span{position:absolute;left:12px;bottom:12px;background:rgba(247,244,238,.92);border-radius:999px;padding:4px 12px;font-size:12.5px;font-weight:600}
+.pl .bd{padding:18px 20px 22px}.plp{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:12px;margin-top:16px}.plp figure{margin:0}.plp img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 14px 14px}.plp figcaption{font-size:12.5px;color:var(--soft);text-align:center;margin-top:6px;line-height:1.3}.pl h3{font-size:24px;margin:0 0 2px}.pl .meta{margin:0;color:var(--soft);font-size:15px}
+</style>
+<div class="band" style="background:var(--peach);text-align:center"><div class="wrap">
+  <span class="script">where they came from</span>
+  <h1>Previous <em>puppies</em></h1>
+  <p style="margin-inline:auto">A look back at some of the sweet puppies we've raised in our home before they went on to their forever families.</p>
+</div></div>
+<div class="band"><div class="wrap">
+  <div class="plbar"><label for="plmom" style="font-weight:500">Show puppies from</label><select id="plmom"></select></div>
+  <div class="pls" id="pls"></div>
+</div></div>
+<div class="band" style="background:var(--peach)"><div class="wrap">
+  <style>.gus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px auto 0;max-width:900px}@media(max-width:560px){.gus{grid-template-columns:repeat(2,minmax(0,1fr))}}.gu{margin:0;border-radius:22px;overflow:hidden;background:var(--card)}.gu img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .4s}.gu:hover img{transform:scale(1.04)}.tns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:28px auto 0;max-width:900px}.tn{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--card);border-radius:22px;padding:8px}.tn figure{margin:0;position:relative;border-radius:16px;overflow:hidden}.tn img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}.tn figcaption{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.88);color:var(--ink);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px}@media(max-width:700px){.tns{grid-template-columns:1fr}}</style>
+  <div style="text-align:center"><span class="script">where are they now</span><h2>All <em>grown up</em></h2><p style="margin-inline:auto">Our puppies grow up into the sweetest family dogs. Here are a few of our graduates, in photos their families shared with us.</p></div>
+  <div class="tns"><div class="tn"><figure><img src="img/grown/tn/p1.jpg" alt="A Smith Homestead puppy at a few weeks old" loading="lazy"><figcaption>Puppy</figcaption></figure><figure><img src="img/grown/tn/a1.jpg" alt="The same puppy all grown up" loading="lazy"><figcaption>All grown</figcaption></figure></div><div class="tn"><figure><img src="img/grown/tn/p2.jpg" alt="A Smith Homestead puppy at a few weeks old" loading="lazy"><figcaption>Puppy</figcaption></figure><figure><img src="img/grown/tn/a2.jpg" alt="The same puppy all grown up" loading="lazy"><figcaption>All grown</figcaption></figure></div><div class="tn"><figure><img src="img/grown/tn/p3.jpg" alt="A Smith Homestead puppy at a few weeks old" loading="lazy"><figcaption>Puppy</figcaption></figure><figure><img src="img/grown/tn/a3.jpg" alt="The same puppy all grown up" loading="lazy"><figcaption>All grown</figcaption></figure></div><div class="tn"><figure><img src="img/grown/tn/p4.jpg" alt="A Smith Homestead puppy at a few weeks old" loading="lazy"><figcaption>Puppy</figcaption></figure><figure><img src="img/grown/tn/a4.jpg" alt="The same puppy all grown up" loading="lazy"><figcaption>All grown</figcaption></figure></div><div class="tn"><figure><img src="img/grown/tn/p5.jpg" alt="A Smith Homestead puppy at a few weeks old" loading="lazy"><figcaption>Puppy</figcaption></figure><figure><img src="img/grown/tn/a5.jpg" alt="The same puppy all grown up" loading="lazy"><figcaption>All grown</figcaption></figure></div><div class="tn"><figure><img src="img/grown/tn/p6.jpg" alt="A Smith Homestead puppy at a few weeks old" loading="lazy"><figcaption>Puppy</figcaption></figure><figure><img src="img/grown/tn/a6.jpg" alt="The same puppy all grown up" loading="lazy"><figcaption>All grown</figcaption></figure></div><div class="tn"><figure><img src="img/grown/tn/p7.jpg" alt="A Smith Homestead puppy at a few weeks old" loading="lazy"><figcaption>Puppy</figcaption></figure><figure><img src="img/grown/tn/a7.jpg" alt="The same puppy all grown up" loading="lazy"><figcaption>All grown</figcaption></figure></div></div>
+  <div class="gus"><figure class="gu"><img src="img/grown/g1.jpg" alt="A grown Smith Homestead doodle at home with their family" loading="lazy"></figure><figure class="gu"><img src="img/grown/g5.jpg" alt="A grown Smith Homestead doodle at home with their family" loading="lazy"></figure><figure class="gu"><img src="img/grown/g6.jpg" alt="A grown Smith Homestead doodle at home with their family" loading="lazy"></figure><figure class="gu"><img src="img/grown/g10.jpg" alt="A grown Smith Homestead doodle at home with their family" loading="lazy"></figure><figure class="gu"><img src="img/grown/g11.jpg" alt="A grown Smith Homestead doodle at home with their family" loading="lazy"></figure><figure class="gu"><img src="img/grown/g12.jpg" alt="A grown Smith Homestead doodle at home with their family" loading="lazy"></figure><figure class="gu"><img src="img/grown/g13.jpg" alt="A grown Smith Homestead doodle at home with their family" loading="lazy"></figure><figure class="gu"><img src="img/grown/g14.jpg" alt="A grown Smith Homestead doodle at home with their family" loading="lazy"></figure><figure class="gu"><img src="img/grown/g15.jpg" alt="A grown Smith Homestead doodle at home with their family" loading="lazy"></figure><figure class="gu"><img src="img/grown/g16.jpg" alt="A grown Smith Homestead doodle at home with their family" loading="lazy"></figure><figure class="gu"><img src="img/grown/g17.jpg" alt="A grown Smith Homestead doodle at home with their family" loading="lazy"></figure><figure class="gu"><img src="img/grown/g18.jpg" alt="A grown Smith Homestead doodle at home with their family" loading="lazy"></figure><figure class="gu"><img src="img/grown/g19.jpg" alt="A grown Smith Homestead doodle at home with their family" loading="lazy"></figure><figure class="gu"><img src="img/grown/g20.jpg" alt="A grown Smith Homestead doodle at home with their family" loading="lazy"></figure><figure class="gu"><img src="img/grown/g21.jpg" alt="A grown Smith Homestead doodle at home with their family" loading="lazy"></figure></div>
+  <div style="display:flex;justify-content:center;margin-top:24px"><a class="btn" href="#apply" data-topic="Puppy application">Join the waitlist →</a></div>
 </div></div>
 </section>
 
@@ -377,7 +460,7 @@ header{position:relative;z-index:20;background:color-mix(in srgb,var(--bg) 92%,t
 <div class="band"><div class="wrap">
   <style>
   .girls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:22px}@media(max-width:900px){.girls{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:620px){.girls{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
-  .girl{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:12px 12px 18px;text-align:center}
+  .prevp{display:inline-block;margin-top:10px;font-size:14px;font-weight:600;color:var(--honey);text-decoration:none;border-bottom:1px solid currentColor}.girl{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:12px 12px 18px;text-align:center}
   .girl .arch{aspect-ratio:4/5;display:grid;place-items:center}
   .girl .arch .dogmark{height:46%;color:var(--honey);opacity:.75}
   .girl .arch img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
@@ -386,7 +469,7 @@ header{position:relative;z-index:20;background:color-mix(in srgb,var(--bg) 92%,t
   <span class="script">the mamas</span>
   <h2>Our girls</h2>
   <p>The sweet mamas behind every litter. Most of them live with guardian families who love them like their own, and they come back to us to whelp and raise their puppies.</p>
-  <div class="girls"><article class="girl"><div class="arch" style="background:var(--peach)"><img src="img/willow.jpg" alt="Willow, a red and white doodle wearing a bow, lying on a bed" style="object-position:50% 30%"></div><h3>Willow</h3><p class="meta"><a class="chk link" href="http://embk.me/willow8360?utm_campaign=cns_ref_dog_pub_profile&amp;utm_medium=email&amp;utm_source=embark" rel="noopener" style="margin-bottom:6px" aria-label="Willow's Embark DNA results">Embark <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><br>Expected to be bred: December 2026</p></article><article class="girl"><div class="arch" style="background:var(--lav)"><img src="img/ollie.jpg?v=5" alt="Ollie, a curly chocolate and white doodle wearing a gingham bow" style="object-position:50% 50%"></div><h3>Ollie</h3><p class="meta"><a class="chk link" href="http://embk.me/ollie6562?utm_campaign=cns_ref_dog_pub_profile&amp;utm_medium=email&amp;utm_source=embark" rel="noopener" style="margin-bottom:6px" aria-label="Ollie's Embark DNA results">Embark <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><br>Puppies due mid-December 2026</p></article><article class="girl"><div class="arch" style="background:var(--sage)"><img src="img/charlie.jpg?v=5" alt="Charlie, a curly red and white doodle" style="object-position:50% 50%"></div><h3>Charlie</h3><p class="meta"><a class="chk link" href="http://embk.me/charlie16536?utm_campaign=cns_ref_dog_pub_profile&amp;utm_medium=email&amp;utm_source=embark" rel="noopener" style="margin-bottom:6px" aria-label="Charlie's Embark DNA results">Embark <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><br>Expected to be bred: around March 2027</p></article><article class="girl"><div class="arch" style="background:var(--peach)"><img src="img/dixie.jpg?v=2" alt="Dixie, a curly red doodle wearing a gingham bow" style="object-position:50% 50%"></div><h3>Dixie</h3><p class="meta"><a class="chk link" href="http://embk.me/iris1177?utm_campaign=cns_ref_dog_pub_profile&amp;utm_medium=email&amp;utm_source=embark" rel="noopener" style="margin-bottom:6px" aria-label="Dixie's Embark DNA results">Embark <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><br>Puppies due late January 2027</p></article><article class="girl"><div class="arch" style="background:var(--lav)"><img src="img/freddie.jpg?v=3" alt="Freddie, a white and red curly doodle wearing a gingham bow" style="object-position:50% 50%"></div><h3>Freddie</h3><p class="meta"><a class="chk link" href="http://embk.me/smithhomesteadsdottiethehottie?utm_campaign=cns_ref_dog_pub_profile&amp;utm_medium=other&amp;utm_source=embark" rel="noopener" style="margin-bottom:6px" aria-label="Freddie's Embark DNA results">Embark <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><br>Expected to be bred: February 2027</p></article><article class="girl"><div class="arch" style="background:var(--sage)"><img src="img/dolly.jpg" alt="Dolly, a red doodle wearing a bow and pink collar" style="object-position:45% 38%"></div><h3>Dolly</h3><p class="meta"><a class="chk link" href="http://embk.me/dolly4309?utm_campaign=cns_ref_dog_pub_profile&amp;utm_medium=email&amp;utm_source=embark" rel="noopener" style="margin-bottom:6px" aria-label="Dolly's Embark DNA results">Embark <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><br>Expected to be bred: July 2027</p></article><article class="girl"><div class="arch" style="background:var(--peach)"><img src="img/millie-mae.jpg?v=2" alt="Millie Mae, a red and white curly doodle" style="object-position:50% 50%"></div><h3>Millie Mae</h3><p class="meta"><a class="chk link" href="http://embk.me/pinkcollar162?utm_campaign=cns_ref_dog_pub_profile&amp;utm_medium=email&amp;utm_source=embark" rel="noopener" aria-label="Millie Mae's Embark DNA results (opens in a new tab)">Embark <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><br>Expected to be bred: March 2027</p></article></div>
+  <div class="girls"><article class="girl"><div class="arch" style="background:var(--peach)"><img src="img/willow.jpg" alt="Willow, a red and white doodle wearing a bow, lying on a bed" style="object-position:50% 30%"></div><h3>Willow</h3><p class="meta"><a class="chk link" href="http://embk.me/willow8360?utm_campaign=cns_ref_dog_pub_profile&amp;utm_medium=email&amp;utm_source=embark" rel="noopener" style="margin-bottom:6px" aria-label="Willow's Embark DNA results">Embark <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><br>Expected to be bred: December 2026</p><a class="prevp" href="#past-litters" data-plmom="Willow">See her previous puppies →</a></article><article class="girl"><div class="arch" style="background:var(--lav)"><img src="img/ollie.jpg?v=5" alt="Ollie, a curly chocolate and white doodle wearing a gingham bow" style="object-position:50% 50%"></div><h3>Ollie</h3><p class="meta"><a class="chk link" href="http://embk.me/ollie6562?utm_campaign=cns_ref_dog_pub_profile&amp;utm_medium=email&amp;utm_source=embark" rel="noopener" style="margin-bottom:6px" aria-label="Ollie's Embark DNA results">Embark <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><br>Puppies due mid-December 2026</p><a class="prevp" href="#past-litters" data-plmom="Ollie">See her previous puppies →</a></article><article class="girl"><div class="arch" style="background:var(--sage)"><img src="img/charlie.jpg?v=5" alt="Charlie, a curly red and white doodle" style="object-position:50% 50%"></div><h3>Charlie</h3><p class="meta"><a class="chk link" href="http://embk.me/charlie16536?utm_campaign=cns_ref_dog_pub_profile&amp;utm_medium=email&amp;utm_source=embark" rel="noopener" style="margin-bottom:6px" aria-label="Charlie's Embark DNA results">Embark <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><br>Expected to be bred: around March 2027</p><a class="prevp" href="#past-litters" data-plmom="Charlie">See her previous puppies →</a></article><article class="girl"><div class="arch" style="background:var(--peach)"><img src="img/dixie.jpg?v=2" alt="Dixie, a curly red doodle wearing a gingham bow" style="object-position:50% 50%"></div><h3>Dixie</h3><p class="meta">Poodle<br><a class="chk link" href="http://embk.me/iris1177?utm_campaign=cns_ref_dog_pub_profile&amp;utm_medium=email&amp;utm_source=embark" rel="noopener" style="margin-bottom:6px" aria-label="Dixie's Embark DNA results">Embark <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><br>Puppies due late January 2027</p><a class="prevp" href="#past-litters" data-plmom="Dixie">See her previous puppies →</a></article><article class="girl"><div class="arch" style="background:var(--lav)"><img src="img/freddie.jpg?v=5" alt="Freddie, a white and red curly doodle sitting on a white blanket" style="object-position:50% 50%"></div><h3>Freddie</h3><p class="meta"><a class="chk link" href="http://embk.me/smithhomesteadsdottiethehottie?utm_campaign=cns_ref_dog_pub_profile&amp;utm_medium=other&amp;utm_source=embark" rel="noopener" style="margin-bottom:6px" aria-label="Freddie's Embark DNA results">Embark <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><br>Expected to be bred: February 2027</p><a class="prevp" href="#past-litters" data-plmom="Freddie">See her previous puppies →</a></article><article class="girl"><div class="arch" style="background:var(--sage)"><img src="img/dolly.jpg" alt="Dolly, a red doodle wearing a bow and pink collar" style="object-position:45% 38%"></div><h3>Dolly</h3><p class="meta"><a class="chk link" href="http://embk.me/dolly4309?utm_campaign=cns_ref_dog_pub_profile&amp;utm_medium=email&amp;utm_source=embark" rel="noopener" style="margin-bottom:6px" aria-label="Dolly's Embark DNA results">Embark <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><br>Expected to be bred: July 2027</p><a class="prevp" href="#past-litters" data-plmom="Dolly">See her previous puppies →</a></article><article class="girl"><div class="arch" style="background:var(--peach)"><img src="img/millie-mae.jpg?v=2" alt="Millie Mae, a red and white curly doodle" style="object-position:50% 50%"></div><h3>Millie Mae</h3><p class="meta"><a class="chk link" href="http://embk.me/pinkcollar162?utm_campaign=cns_ref_dog_pub_profile&amp;utm_medium=email&amp;utm_source=embark" rel="noopener" aria-label="Millie Mae's Embark DNA results (opens in a new tab)">Embark <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><br>Expected to be bred: March 2027</p><a class="prevp" href="#past-litters" data-plmom="Millie Mae">See her previous puppies →</a></article></div>
 </div></div>
 <div class="band" style="padding-top:0"><div class="wrap">
   <h2>Our boys</h2>
@@ -401,8 +484,8 @@ header{position:relative;z-index:20;background:color-mix(in srgb,var(--bg) 92%,t
   <span class="script">their well-earned rest</span>
   <h2>Retired with love</h2>
   <div class="dogs" style="margin-top:22px">
-    <div class="dog"><div class="arch" style="background:var(--card)"><img src="img/quinny.jpg?v=3" alt="Quinny, a red goldendoodle wearing a gingham bow" style="object-position:50% 50%"></div><div><h3>Quinny</h3><p>Our Quinny girl was our O.G. breeding dog. She spoiled us rotten with her even temperament, intuitive responses, and her ability to mother like nobody's business! She blessed us with large litters of 10 or 11 every time and loved on those pups fiercely.</p><span class="chk">Embark</span></div></div>
-    <div class="dog"><div class="arch" style="background:var(--card)"><img src="img/rainy.jpg" alt="Rainy, a shaggy apricot goldendoodle sitting on a bed" style="object-position:50% 30%"></div><div><h3>Rainy</h3><p>Rainy is Quinny's daughter and the goofball of the bunch. She's quirky, silly and keeps everyone around her laughing, and she passed her mama's sweet, loving heart on to every one of her pups. Now she's enjoying her well-earned retirement with her family, who adore her.</p><a class="chk link" href="http://embk.me/rainy125?utm_campaign=cns_ref_dog_pub_profile&amp;utm_medium=email&amp;utm_source=embark" rel="noopener" aria-label="Rainy's Embark DNA results">Embark <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div></div>
+    <div class="dog"><div class="arch" style="background:var(--card)"><img src="img/quinny.jpg?v=3" alt="Quinny, a red goldendoodle wearing a gingham bow" style="object-position:50% 50%"></div><div><h3>Quinny</h3><p>Our Quinny girl was our O.G. breeding dog. She spoiled us rotten with her even temperament, intuitive responses, and her ability to mother like nobody's business! She blessed us with large litters of 10 or 11 every time and loved on those pups fiercely.</p><span class="chk">Embark</span><a class="link" href="#past-litters" data-plmom="Quinny" style="display:block;margin-top:8px;font-size:14px;color:var(--honey);font-weight:600">See her previous puppies →</a></div></div>
+    <div class="dog"><div class="arch" style="background:var(--card)"><img src="img/rainy.jpg" alt="Rainy, a shaggy apricot goldendoodle sitting on a bed" style="object-position:50% 30%"></div><div><h3>Rainy</h3><p>Rainy is Quinny's daughter and the goofball of the bunch. She's quirky, silly and keeps everyone around her laughing, and she passed her mama's sweet, loving heart on to every one of her pups. Now she's enjoying her well-earned retirement with her family, who adore her.</p><a class="chk link" href="http://embk.me/rainy125?utm_campaign=cns_ref_dog_pub_profile&amp;utm_medium=email&amp;utm_source=embark" rel="noopener" aria-label="Rainy's Embark DNA results">Embark <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="link" href="#past-litters" data-plmom="Rainy" style="display:block;margin-top:8px;font-size:14px;color:var(--honey);font-weight:600">See her previous puppies →</a></div></div>
   </div>
   <p style="margin-top:26px">Interested in raising one of our future mamas? <a class="arrow" href="#guardian">Learn about our guardian program →</a></p>
 </div></div>
@@ -429,9 +512,22 @@ header{position:relative;z-index:20;background:color-mix(in srgb,var(--bg) 92%,t
     <li><div><h3>Reserve with a deposit</h3><p>Once approved, a deposit holds your place on the list for the litter and size you want.</p></div></li>
     <li><div><h3>Puppy updates</h3><p>When the litter arrives you'll get photos and videos every week so you can watch them grow.</p></div></li>
     <li><div><h3>Pick day</h3><p>Around 6 weeks, families choose in reservation order, with our honest input on personalities.</p></div></li>
-    <li><div><h3>Go-home day</h3><p>At 8 weeks, pick up in person or arrange a flight nanny. Your balance is due at pickup.</p></div></li>
+    <li><div><h3>Go-home day</h3><p>At 8 weeks, pick up in person or choose one of the delivery options below. Your balance is due at pickup.</p></div></li>
   </ol>
   <p style="margin-top:28px"><a class="btn" href="#apply">Start your application →</a></p>
+</div></div>
+<div class="band" id="delivery" style="padding-top:0"><div class="wrap">
+  <style>.dopts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:24px}.dopt{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px 24px;display:flex;flex-direction:column}.dopt svg{width:42px;height:42px;color:var(--honey);margin-bottom:12px}.dopt h3{font-size:24px;margin-bottom:.25em}.dopt p{margin:0 0 14px;font-size:15.5px}.dopt .dp{margin-top:auto;font-weight:600;color:var(--honey);font-size:15px}@media(max-width:1100px){.dopts{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.dopts{grid-template-columns:minmax(0,1fr)}}</style>
+  <span class="script">bringing them home</span>
+  <h2>Pick up &amp; delivery options</h2>
+  <p>However far away you are, we'll help get your puppy home safely.</p>
+  <div class="dopts">
+    <div class="dopt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg><h3>Pick up</h3><p>Come meet us in Utah on go-home day. We'll go over your go-home bundle, feeding and first-week tips, and answer every question before you head home.</p><span class="dp">Free</span></div>
+    <div class="dopt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16V9l2-4h11l3 4h2v7"/><path d="M3 16h18"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg><h3>Car delivery</h3><p>We'll drive your puppy to you or meet you partway, so they travel with someone they already know.</p><span class="dp">Ask us for a quote</span></div>
+    <div class="dopt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="7" width="14" height="12" rx="2"/><path d="M9 7V4.5h6V7"/><path d="M9 11v4M15 11v4"/><circle cx="8" cy="20.5" r=".8"/><circle cx="16" cy="20.5" r=".8"/></svg><h3>Airport drop off</h3><p>Flying in? We'll meet you at the Salt Lake City or Provo airport with your puppy so you can fly home together, with them riding in the cabin at your feet.</p><span class="dp">Ask us for a quote</span></div>
+    <div class="dopt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5c.9 0 1.5.9 1.5 2V9l7 4.2v1.8l-7-2.2v4.6l2.2 1.7V21L12 20l-3.7 1v-1.9l2.2-1.7v-4.6l-7 2.2v-1.8l7-4.2V4.5c0-1.1.6-2 1.5-2z"/></svg><h3>Flight nanny</h3><p>A trusted flight nanny flies with your puppy in the cabin, right at their feet, and hands them to you at your nearest airport.</p><span class="dp">Ask us for a quote</span></div>
+  </div>
+  <p style="margin-top:22px"><a class="btn ghost" href="#apply" data-topic="Pick up &amp; delivery">Ask about delivery →</a></p>
 </div></div>
 <div class="band" style="background:var(--card);border-top:1px solid var(--line)"><div class="wrap">
   <style>.wk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:24px}.wk div{background:var(--bg);border-radius:22px;padding:22px}.wk b{display:block;font:600 14px Jost;color:var(--honey);margin-bottom:4px}.wk h3{font-size:22px}.wk p{margin:0;font-size:15.5px}@media(max-width:820px){.wk{grid-template-columns:minmax(0,1fr)}}</style>
@@ -456,7 +552,8 @@ header{position:relative;z-index:20;background:color-mix(in srgb,var(--bg) 92%,t
 .prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:28px}
 .price{background:var(--card);border:1px solid var(--line);border-radius:999px 999px 26px 26px;padding:56px 26px 30px;text-align:center}
 .price:nth-child(2){background:var(--peach);border-color:transparent}
-.price .amt{font:600 46px/1 "Cormorant Garamond",serif;margin:8px 0 6px;white-space:nowrap}
+.price .pprice{font:400 22px Fraunces,serif;margin:2px 0 6px}
+.amt{font:400 clamp(28px,2.6vw,36px)/1.1 Fraunces,serif;margin:8px 0 6px;white-space:nowrap}
 @media(max-width:820px){.prices{grid-template-columns:minmax(0,1fr)}.price{border-radius:26px;padding-top:30px}}
 .incl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 30px;margin-top:20px}
 @media(max-width:620px){.incl{grid-template-columns:minmax(0,1fr)}}
@@ -465,17 +562,29 @@ table{border-collapse:collapse;width:100%;margin-top:14px}td,th{text-align:left;
 <div class="band" style="background:var(--lav)"><div class="wrap">
   <span class="script">clear and simple</span>
   <h1>Puppy pricing</h1>
-  <p>Three sizes, one big heart. One price per size, with everything your puppy needs for a great start included.</p>
+  <p>Three sizes, one big heart. Each puppy is priced individually within its size range, and every one comes with everything they need for a great start.</p>
 </div></div>
 <div class="band" style="padding-top:0"><div class="wrap">
   <div class="prices">
-    <div class="price"><h3>Micro</h3><div class="amt">$4,500</div><p>about 5–15 lb grown</p></div>
-    <div class="price"><h3>Toy</h3><div class="amt">$4,100</div><p>about 15–20 lb grown</p></div>
-    <div class="price"><h3>Mini</h3><div class="amt">$3,700</div><p>about 25–35 lb grown</p></div>
+    <div class="price"><h3>Micro</h3><div class="amt">$4,300–$5,000</div><p>about 5–15 lb grown</p></div>
+    <div class="price"><h3>Toy</h3><div class="amt">$3,800–$4,500</div><p>about 15–20 lb grown</p></div>
+    <div class="price"><h3>Mini</h3><div class="amt">$3,500–$4,200</div><p>about 25–35 lb grown</p></div>
   </div>
-  <p class="note" style="margin-top:12px">Sample prices — set your own.</p>
-  <h2 style="margin-top:44px">Every puppy includes</h2>
-  <ul class="ticks incl"><li>Vet check, vaccines and deworming</li><li>Microchip</li><li>1-year health guarantee</li><li>Starter food and comfort blanket</li><li>Crate and potty-training head start</li></ul>
+  <p class="note" style="margin-top:12px">Where a puppy falls in the range depends on sex and markings. Boys are priced a little lower than girls, and unique markings may be priced higher. Each puppy's price is listed on their card.</p>
+  <div class="split" style="margin-top:44px">
+  <div aria-hidden="true" style="width:100%;aspect-ratio:1/1;border-radius:20px;background:var(--peach)"></div>
+  <div>
+    <span class="script">what comes home with your puppy</span>
+    <h2>A go-home bundle</h2>
+    <ul class="ticks">
+      <li>Vet health check, age-appropriate vaccines and deworming</li>
+      <li>Microchip, registered to your family</li>
+      <li>1-year health guarantee in writing</li>
+      <li>Starter food, a blanket that smells like mom, and a favorite toy</li>
+      <li>Crate and potty-training head start</li>
+    </ul>
+  </div>
+</div>
   <h2 style="margin-top:36px">Deposits and extras</h2>
   <table><thead><tr><th>Item</th><th>Amount</th></tr></thead><tbody>
     <tr><td>Reservation deposit (applied to price)</td><td>$500</td></tr>
@@ -488,12 +597,18 @@ table{border-collapse:collapse;width:100%;margin-top:14px}td,th{text-align:left;
     <p>Every puppy comes with a <strong>1-year written health guarantee</strong> against genetic conditions. You'll get the full contract to read before you place a deposit, so you know exactly what's covered.</p>
   </div>
 
-  <h2 style="margin-top:44px">Getting your puppy home</h2>
-  <table class="ttable"><thead><tr><th>Option</th><th>Details</th><th style="text-align:right">Price</th></tr></thead><tbody>
-    <tr><td>Pickup at our home</td><td>Utah, by appointment on go-home day</td><td style="text-align:right;white-space:nowrap">Free</td></tr>
-    <tr><td>Flight nanny</td><td>A nanny flies with your puppy in the cabin to your nearest airport</td><td style="text-align:right;white-space:nowrap">Quoted per trip</td></tr>
-    <tr><td>Ground delivery</td><td>Hand delivery by car within driving distance</td><td style="text-align:right;white-space:nowrap">Quoted per trip</td></tr>
-  </tbody></table>
+  <div style="margin-top:44px">
+  <span class="script">bringing them home</span>
+  <h2>Getting your puppy home</h2>
+  <p>However far away you are, we'll help get your puppy home safely.</p>
+  <div class="dopts">
+    <div class="dopt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg><h3>Pick up</h3><p>Come meet us in Utah on go-home day. We'll go over your go-home bundle, feeding and first-week tips, and answer every question before you head home.</p><span class="dp">Free</span></div>
+    <div class="dopt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16V9l2-4h11l3 4h2v7"/><path d="M3 16h18"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg><h3>Car delivery</h3><p>We'll drive your puppy to you or meet you partway, so they travel with someone they already know.</p><span class="dp">Ask us for a quote</span></div>
+    <div class="dopt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="7" width="14" height="12" rx="2"/><path d="M9 7V4.5h6V7"/><path d="M9 11v4M15 11v4"/><circle cx="8" cy="20.5" r=".8"/><circle cx="16" cy="20.5" r=".8"/></svg><h3>Airport drop off</h3><p>Flying in? We'll meet you at the Salt Lake City or Provo airport with your puppy so you can fly home together, with them riding in the cabin at your feet.</p><span class="dp">Ask us for a quote</span></div>
+    <div class="dopt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5c.9 0 1.5.9 1.5 2V9l7 4.2v1.8l-7-2.2v4.6l2.2 1.7V21L12 20l-3.7 1v-1.9l2.2-1.7v-4.6l-7 2.2v-1.8l7-4.2V4.5c0-1.1.6-2 1.5-2z"/></svg><h3>Flight nanny</h3><p>A trusted flight nanny flies with your puppy in the cabin, right at their feet, and hands them to you at your nearest airport.</p><span class="dp">Ask us for a quote</span></div>
+  </div>
+  <p style="margin-top:22px"><a class="btn ghost" href="#apply" data-topic="Pick up &amp; delivery">Ask about delivery →</a></p>
+  </div>
 
   <div style="margin-top:44px;background:var(--lav);border-radius:28px;padding:clamp(20px,3.5vw,36px)">
     <h2 style="font-size:32px">Keeping you safe from puppy scams</h2>
@@ -512,7 +627,7 @@ table{border-collapse:collapse;width:100%;margin-top:14px}td,th{text-align:left;
   <span class="script">a head start at home</span>
   <h1>Puppy <em>training</em></h1>
   <p style="margin-inline:auto">Want your puppy to come home with good habits already started? Add our 4-week training program, taught by a trusted local dog trainer we work with here in our city.</p>
-  <div class="tprice"><b>$800</b><span>for 4 weeks</span></div><br>
+  <div class="tprice"><b>$900</b><span>for 4 weeks</span></div><br>
   <a class="btn" href="#apply" data-topic="Puppy training program">Ask about training →</a>
 </div></div>
 <div class="band"><div class="wrap">
@@ -527,7 +642,7 @@ table{border-collapse:collapse;width:100%;margin-top:14px}td,th{text-align:left;
 <div class="band" style="padding-top:0"><div class="wrap gk">
   <div><span class="script">good to know</span><h2>The details</h2></div>
   <ul class="ticks">
-    <li>$800 for the full 4-week program</li>
+    <li>$900 for the full 4-week program</li>
     <li>Taught by a local dog trainer we know and trust</li>
     <li>Focused on everyday basics like crate and potty habits, leash manners and simple commands</li>
     <li>Your puppy goes home about 4 weeks later than our usual 8 weeks</li>
@@ -682,8 +797,8 @@ details p{padding:0 22px 18px;margin:0}
 <div class="band"><div class="wrap">
   <style>.gcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.gcols>div{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(20px,3vw,34px)}@media(max-width:760px){.gcols{grid-template-columns:minmax(0,1fr)}}</style>
   <div class="gcols">
-    <div><h2 style="font-size:32px">What you receive</h2><ul class="ticks"><li>A forever loving family dog</li><li>A health-tested, Embark DNA-tested puppy from our program</li><li>Breeding-related vet care and health testing paid by us</li><li>When her breeding years are done, she's spayed and fully yours</li></ul></div>
-    <div><h2 style="font-size:32px">What we ask</h2><ul class="ticks"><li>Live within easy driving distance of us</li><li>Bring her to us for health testing, breeding and whelping</li><li>Keep her on the food and care plan we agree on</li><li>Keep her as an inside family pet</li><li>Keep her well groomed</li></ul></div>
+    <div><h2 style="font-size:32px">What you receive</h2><ul class="ticks"><li>A forever loving family dog</li><li>A health-tested, Embark DNA-tested puppy from our program</li><li>Breeding-related vet care and health testing paid by us</li><li>When her breeding years are done, she's spayed and fully yours</li><li>Visits to cuddle and play with her puppies</li></ul></div>
+    <div><h2 style="font-size:32px">What we ask</h2><ul class="ticks"><li>Live within easy driving distance of us</li><li>Bring her to us for health testing, breeding and whelping</li><li>Keep her on the food and care plan we agree on</li><li>Keep her as an inside family pet</li><li>Keep her well groomed</li><li>Put her through a proper training program</li></ul></div>
   </div>
   <p class="note" style="margin-top:14px">Sample terms — adjust to match your guardian contract.</p>
   <p style="margin-top:22px"><a class="btn" href="#apply" data-topic="General question">Ask about becoming a guardian →</a></p>
@@ -691,134 +806,6 @@ details p{padding:0 22px 18px;margin:0}
 </section>
 
 <!-- ============ APPLY ============ -->
-<section class="page" id="p-welcome">
-<style>
-.wl-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,5vw,64px);align-items:center}
-.wl-hero img{display:block;width:100%;aspect-ratio:5/6;object-fit:cover;border-radius:999px 999px 20px 20px}
-.wl-video{display:flex;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(18px,3vw,28px);text-decoration:none;color:inherit}
-.wl-play{flex:none;width:64px;height:64px;border-radius:50%;background:var(--honey);display:grid;place-items:center}
-.wl-play:after{content:"";border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
-.wl-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-.wl-grid>div{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(20px,3vw,32px)}
-.wl-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0}
-.wl-steps div{background:var(--peach);border-radius:18px;padding:14px;text-align:center}
-.wl-steps b{display:block;font:600 21px/1.1 "Cormorant Garamond",Georgia,serif}
-.wl-list{list-style:none;padding:0;margin:0}
-.wl-list li{padding:9px 0 9px 28px;border-bottom:1px solid var(--line);position:relative}
-.wl-list li:before{content:"";position:absolute;left:4px;top:17px;width:9px;height:9px;border-radius:50%;background:var(--honey)}
-.fill{background:light-dark(#fff4d6,#3d3420);border:1px dashed var(--honey);border-radius:8px;padding:1px 7px;font-style:italic}
-@media(max-width:760px){.wl-hero,.wl-grid{grid-template-columns:minmax(0,1fr)}.wl-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
-<div class="band" style="background:var(--peach)"><div class="wrap wl-hero">
-  <div>
-    <span class="script">you’re officially family</span>
-    <h1>Welcome home, <i>little one</i></h1>
-    <p>Thank you for choosing a Smith Homestead puppy! Here is everything you need to get ready for go-home day: what to feed, the setup we use, what comes in your go-home bag, and how far along your puppy is with crate and potty training.</p>
-    <p class="note">Save this page — you can come back to it any time before and after go-home day.</p>
-  </div>
-  <img src="img/hero-litter.jpg" alt="A litter of doodle puppies snuggled together">
-</div></div>
-
-<div class="band"><div class="wrap">
-  <a class="wl-video" id="wl-video" href="#welcome" aria-label="Watch our welcome video">
-    <span class="wl-play" aria-hidden="true"></span>
-    <span><span class="script" style="margin:0">start here</span><b style="font:600 26px/1.15 'Cormorant Garamond',Georgia,serif;display:block">Watch our go-home video</b><span class="note" id="wl-video-note">Video coming soon — we’ll text you as soon as it’s up.</span></span>
-  </a>
-</div></div>
-
-<div class="band" style="padding-top:0"><div class="wrap wl-grid">
-  <div>
-    <span class="script">what we feed</span>
-    <h2>Puppy food</h2>
-    <p>Your puppy is eating <b>Diamond Naturals Puppy, Chicken &amp; Rice</b>. We send a starter bag home with you, so pick up the same food before go-home day — it’s sold at most farm and pet stores and online.</p>
-    <ul class="wl-list">
-      <li>Meals: 3 times a day at 8 weeks — <span class="fill">amount per meal</span></li>
-      <li>Fresh water available all day; pick it up about 2 hours before bedtime to help with nighttime potty trips</li>
-      <li>Keep treats small and simple for the first couple of weeks while their tummy settles</li>
-      <li>Stay on puppy food until about 10–12 months old — ask your vet when to switch to adult food</li>
-    </ul>
-  </div>
-  <div>
-    <span class="script">if you’re switching</span>
-    <h2>Changing foods</h2>
-    <p>Keep your puppy on Diamond Naturals for the first 2 weeks home — a new home is a big change for a little tummy. If you want to switch after that, go slowly. Puppies do best with a 10–14 day switch:</p>
-    <div class="wl-steps" style="grid-template-columns:repeat(auto-fit,minmax(88px,1fr))"><div><b>Days 1–3</b>¼ new<br>¾ old</div><div><b>Days 4–6</b>½ new<br>½ old</div><div><b>Days 7–9</b>¾ new<br>¼ old</div><div><b>Days 10–12</b>90% new</div><div><b>Day 13+</b>all new</div></div>
-    <ul class="wl-list"><li>Keep the same mealtimes and amounts so the only thing changing is the food</li><li>Loose stool? Go back to the last mix that worked for 2–3 days, then move ahead more slowly</li><li>Call your vet if vomiting or diarrhea is severe, keeps coming back, or lasts more than a day</li></ul>
-  </div>
-</div></div>
-
-<div class="band" style="background:var(--sage)"><div class="wrap wl-grid">
-  <div>
-    <span class="script">what we use at home</span>
-    <h2>Our puppy setup</h2>
-    <p>This is the same setup your puppy is used to, so copying it makes the first nights much easier.</p>
-    <ul class="wl-list">
-      <li>Crate: <span class="fill">size &amp; brand</span> with a divider so it grows with your puppy</li>
-      <li>Playpen: <span class="fill">brand / size</span></li>
-      <li>Potty trays: <span class="fill">tray &amp; litter we use</span> — your puppy has used potty trays since 3 weeks old</li>
-      <li>Bed &amp; blankets: <span class="fill">what we use</span></li>
-      <li>Bowls, toys &amp; chews: <span class="fill">favorites</span></li>
-    </ul>
-  </div>
-  <div>
-    <span class="script">what comes home with you</span>
-    <h2>Your go-home bag</h2>
-    <ul class="wl-list">
-      <li>Starter bag of their food</li>
-      <li>A blanket that smells like mom and littermates — put it in the crate the first night</li>
-      <li>A favorite toy</li>
-      <li>Health records: vet check, vaccines and deworming dates</li>
-      <li>Microchip information</li>
-      <li>Your contract and 1-year health guarantee</li>
-      <li><span class="fill">anything else in the bag</span></li>
-    </ul>
-  </div>
-</div></div>
-
-<div class="band"><div class="wrap wl-grid">
-  <div>
-    <span class="script">how far along they are</span>
-    <h2>Crate &amp; potty training</h2>
-    <ul class="wl-list">
-      <li><b>From 3 weeks:</b> a separate potty area in the pen, so puppies learn to keep their bed clean</li>
-      <li><b>From 4 weeks:</b> an open crate in the pen for napping and exploring</li>
-      <li><b>From 5 weeks:</b> short crate naps with the door closed</li>
-      <li><b>Weeks 7–8:</b> crate practice, short car rides and time alone in the crate</li>
-      <li><span class="fill">how long they nap in the crate / anything you do differently</span></li>
-    </ul>
-    <p class="note" style="margin-top:12px">They have a great head start, but every puppy needs consistency in a new home.</p>
-  </div>
-  <div>
-    <span class="script">the first few nights</span>
-    <h2>Keep it going at home</h2>
-    <ul class="wl-list">
-      <li>Put the crate next to your bed for the first week or two</li>
-      <li>Potty break right before bed, and once in the middle of the night at first</li>
-      <li>Take them out after every nap, meal and play session</li>
-      <li>Praise every potty outside — stay calm and quiet about accidents</li>
-      <li>Short, happy crate time during the day, not just at night</li>
-    </ul>
-  </div>
-</div></div>
-
-<div class="band" style="background:var(--lav)"><div class="wrap">
-  <span class="script">before go-home day</span>
-  <h2>Your checklist</h2>
-  <ul class="wl-list" style="max-width:720px">
-    <li>Buy the same food we use</li>
-    <li>Set up the crate, playpen and potty area</li>
-    <li>Puppy-proof: cords, shoes, small objects and toxic plants out of reach</li>
-    <li>Book a vet exam within 3 business days of pickup — it’s required for your health guarantee</li>
-    <li>Plan your drive or flight details with us</li>
-    <li>Bring a towel and a small crate or carrier for the ride home</li>
-  </ul>
-  <p style="margin-top:18px">Questions? Text us anytime — we love hearing from our families.</p>
-</div></div>
-<script>
-{const V='';/* paste the YouTube or Vimeo link between the quotes */
- const a=document.getElementById('wl-video');if(V&&/^https:\/\//.test(V)){a.href=V;a.target='_blank';a.rel='noopener';document.getElementById('wl-video-note').textContent='Opens in YouTube'}}
-</script>
-</section>
 <section class="page" id="p-apply">
 <style>
 .applywrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,64px)}
@@ -845,7 +832,7 @@ textarea{min-height:110px;resize:vertical}
   </div>
   <div>
     <form id="appform" novalidate>
-      <label>What can we help with?<select id="topic" name="topic"><option>Puppy application</option><option>Quick adoption</option><option>Schedule a FaceTime</option><option>Stud service inquiry</option><option>Puppy training program</option><option>General question</option></select></label>
+      <label>What can we help with?<select id="topic" name="topic"><option>Puppy application</option><option>Quick adoption</option><option>Schedule a FaceTime</option><option>Stud service inquiry</option><option>Puppy training program</option><option>Pick up &amp; delivery</option><option>General question</option></select></label>
       <div class="two"><label>Your name<input id="f-name" name="name" required autocomplete="name"></label><label>Email<input id="f-email" name="email" type="email" required autocomplete="email"></label></div>
       <div class="two"><label>Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel"></label><label>City and state<input id="f-city" name="city"></label></div>
       <div class="two"><label>Preferred size<select id="f-size" name="size"><option>No preference</option><option>Micro</option><option>Toy</option><option>Mini</option></select></label><label>Timing<select id="f-time" name="timing"><option>As soon as possible</option><option>Next 3 months</option><option>3–6 months</option><option>Just exploring</option></select></label></div>
@@ -873,7 +860,11 @@ textarea{min-height:110px;resize:vertical}
 .dtop .arch{aspect-ratio:4/5}.dtop .arch img{display:block;width:100%;height:100%;object-fit:cover}
 .dsec{margin-top:clamp(22px,3vw,34px)}.dsec h3{font-size:24px;margin-bottom:12px}
 .wts{display:grid;gap:8px}
-.wrow{display:grid;grid-template-columns:5.2em minmax(0,1fr) 5.5em;gap:12px;align-items:center;font-size:15px}
+.wrow{display:grid;grid-template-columns:5.2em minmax(0,1fr) 5.5em auto;gap:12px;align-items:center;font-size:15px}
+.pred{background:var(--peach);border-radius:20px;padding:18px 22px;margin:0 0 16px}.pred .script{display:block}
+.pbig{font:400 clamp(30px,4vw,40px)/1.1 Fraunces,serif;color:var(--honey);margin:4px 0 6px}.pred p{margin:0;font-size:15px}
+.pnote{font-size:15px;color:var(--soft);margin:0 0 12px}
+.west{font-style:normal;font-size:13px;color:var(--soft);min-width:96px;text-align:right}
 .wbar{height:14px;border-radius:99px;background:var(--card);border:1px solid var(--line);overflow:hidden}.wbar i{display:block;height:100%;background:var(--honey);border-radius:99px}
 .wrow b{text-align:right;font-weight:600;white-space:nowrap}.wrow b.na{color:var(--soft);font-weight:400}
 .gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
@@ -897,7 +888,7 @@ footer h3{color:var(--bg)}footer .fine{max-width:1240px;margin:36px auto 0;paddi
 <footer>
   <div class="wrap">
     <div><div class="wm" style="margin-bottom:16px"><small style="font-size:20px;color:var(--bg);text-transform:uppercase;letter-spacing:.18em;margin-right:-.18em">Smith Homestead</small><b style="font-size:30px;color:#d9b97c">Doodles</b></div><p style="opacity:.85">Family-raised doodle puppies in Utah. Small litters, big love.</p><a class="btn" href="#apply" style="background:var(--bg);color:var(--ink);display:inline-flex">Apply now →</a></div>
-    <div><h3 style="font-size:20px">Puppies</h3><a href="#puppies">Available puppies</a><a href="#quick">Quick adoptions</a><a href="#pricing">Pricing</a><a href="#process">Adoption process</a></div>
+    <div><h3 style="font-size:20px">Puppies</h3><a href="#puppies">Available puppies</a><a href="#quick">Quick adoptions</a><a href="#upcoming">Upcoming litters</a><a href="#past-litters">Previous puppies</a><a href="#pricing">Pricing</a><a href="#process">Adoption process</a></div>
     <div><h3 style="font-size:20px">About</h3><a href="#about">About us</a><a href="#our-dogs">Our dogs</a><a href="#stud">Stud services</a><a href="#guardian">Guardian program</a><a href="#training">Puppy training</a><a href="#families">Our families</a><a href="#faq">FAQ</a><a href="#apply">Contact</a></div>
   </div>
   <div class="fine">© <span id="yr"></span> Smith Homestead Doodles · Utah</div>
@@ -906,37 +897,42 @@ footer h3{color:var(--bg)}footer .fine{max-width:1240px;margin:36px auto 0;paddi
 <script>
 {
 const PUPS=[
- {n:'Clover',sex:'Girl',size:'Micro',col:'Apricot',st:'Available',ready:true,img:'img/gallery/g04.jpg',pos:'50% 35%',weights:[],photos:[],videos:[],bg:'var(--peach)'},
- {n:'Juniper',sex:'Girl',size:'Toy',col:'Cream',st:'Reserved',img:'img/gallery/g43.jpg',pos:'50% 55%',weights:[],photos:[],videos:[],bg:'var(--lav)'},
- {n:'Maverick',sex:'Boy',size:'Mini',col:'Red with white blaze',st:'Available',img:'img/gallery/g40.jpg',pos:'50% 82%',weights:[],photos:[],videos:[],bg:'var(--sage)'},
- {n:'Biscuit',sex:'Boy',size:'Toy',col:'Red & white',st:'Available',ready:true,img:'img/gallery/g06.jpg',pos:'50% 38%',weights:[],photos:[],videos:[],bg:'var(--peach)'},
- {n:'Poppy',sex:'Girl',size:'Mini',col:'Red',st:'Available',img:'img/gallery/g34.jpg',pos:'50% 62%',weights:[],photos:[],videos:[],bg:'var(--lav)'},
- {n:'Fig',sex:'Boy',size:'Micro',col:'Apricot',st:'Reserved',img:'img/gallery/g39.jpg',pos:'45% 50%',weights:[],photos:[],videos:[],bg:'var(--sage)'}
+ {n:'Clover',breed:'Goldendoodle',sex:'Girl',size:'Micro',col:'Apricot',st:'Available',ready:true,img:'img/gallery/g04.jpg',pos:'50% 35%',weights:[9,13,17,21,25,29,33,37],photos:[],videos:[],bg:'var(--peach)'},
+ {n:'Juniper',breed:'Goldendoodle',sex:'Girl',size:'Toy',col:'Cream',st:'Reserved',img:'img/gallery/g43.jpg',pos:'50% 55%',weights:[],photos:[],videos:[],bg:'var(--lav)'},
+ {n:'Maverick',breed:'Goldendoodle',sex:'Boy',size:'Mini',col:'Red with white blaze',st:'Available',img:'img/gallery/g40.jpg',pos:'50% 82%',weights:[],photos:[],videos:[],bg:'var(--sage)'},
+ {n:'Biscuit',breed:'Goldendoodle',sex:'Boy',size:'Toy',col:'Red & white',st:'Available',ready:true,img:'img/gallery/g06.jpg',pos:'50% 38%',weights:[],photos:[],videos:[],bg:'var(--peach)'},
+ {n:'Poppy',breed:'Goldendoodle',sex:'Girl',size:'Mini',col:'Red',st:'Available',img:'img/gallery/g34.jpg',pos:'50% 62%',weights:[],photos:[],videos:[],bg:'var(--lav)'},
+ {n:'Fig',breed:'Goldendoodle',sex:'Boy',size:'Micro',col:'Apricot',st:'Reserved',img:'img/gallery/g39.jpg',pos:'45% 50%',weights:[],photos:[],videos:[],bg:'var(--sage)'}
 ];
 const FAQ=[
  ['What health testing do you do?','Every parent has a full Embark DNA panel. You can open each dog\u2019s Embark results from their card on our Our dogs page.'],
  ['What is a guardian home?','A guardian family raises one of our future breeding dogs as their own pet. When her breeding years are done, she is spayed and fully theirs. See our Guardian program page for details.'],
  ['How do I pay, and how do I avoid puppy scams?','We only take payment after we\u2019ve talked with you directly, and every payment detail is written in your contract. We never ask for gift cards. If anyone else contacts you about one of our puppies, reach out to us first.'],
  ['How old are puppies when they go home?','Puppies go home at 8 weeks old, after their vet check, first vaccines and microchip.'],
- ['Do you ship puppies?','We prefer in-person pickup so we can meet you. For families farther away we can arrange a flight nanny who flies in the cabin with your puppy.'],
+ ['Do you ship puppies?','Yes! We love placing puppies with families from all over. We can deliver by car, meet you at the Salt Lake City or Provo airport so you can fly home together, or send a flight nanny who flies with your puppy in the cabin. See the pick up and delivery options on our Adoption process page.'],
  ['Are your doodles hypoallergenic?','No dog is truly allergy-free, but low-shedding coats are often easier for people with mild allergies. We are happy to talk through your situation.'],
  ['How are puppies matched to families?','Families pick in the order their deposits were placed. We share honest notes on each puppy’s personality to help you choose.'],
  ['Is the deposit refundable?','Deposits hold your place on our list and are applied to your puppy’s price. Our full deposit terms are shared with you before you pay.'],
  ['What health guarantee do you offer?','Every puppy comes with a 1-year written health guarantee against genetic conditions. You\u2019ll get the full contract to read before you place a deposit.'],
  ['Can we visit?','Yes — visits are by appointment once puppies are old enough and their vaccines allow.'],
+ ['How do I get my puppy home?','You can pick up your puppy from us in Utah, or we can arrange car delivery, meet you at the Salt Lake City or Provo airport, or send a flight nanny who flies with your puppy in the cabin. See the pick up and delivery options on our Adoption process page.'],
  ['What should we buy before go-home day?','A crate, the food we send home with you, a soft bed, chew toys, an enzyme cleaner and a vet appointment for the first week.']
 ];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let filter='All';
+let filter='All',breed='All';
+const bl=[['All','All puppies'],['Cavapoo','Cavapoos'],['Goldendoodle','Goldendoodles']];
+function drawBreeds(){$('#breeds').innerHTML=bl.map(([v,l])=>`<button aria-pressed="${v===breed}" data-b="${v}">${l}</button>`).join('')}
 const fl=['All','Micro','Toy','Mini','Quick adoptions'];
 function drawFilters(){$('#filters').innerHTML=fl.map(f=>`<button class="chip" aria-pressed="${f===filter}" data-f="${f}">${f}</button>`).join('')}
-const card=p=>`<article class="pup" data-open="${esc(p.n)}" tabindex="0" role="button" aria-label="See ${esc(p.n)}'s weights, photos and video"><div class="arch" style="background:${p.bg}">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.n)}, ${esc(p.col.toLowerCase())} puppy" loading="lazy"${p.pos?` style="object-position:${p.pos}"`:''}>`:`<svg viewBox="0 0 200 200" style="--fur:${p.fur};--fur2:${p.fur2};${p.mz?'--muzzle:'+p.mz:''}" role="img" aria-label="Illustration of ${esc(p.n)}"><use href="#pup"/></svg>`}</div><h3>${esc(p.n)}</h3><p class="meta">${esc(p.sex)} · ${esc(p.size)} · ${esc(p.col)}${p.ready?' · ready now':''}</p><p class="more">Weights, photos &amp; video →</p><div class="row"><span class="tag ${p.st==='Reserved'?'res':''}">${esc(p.st)}</span>${p.st==='Available'?`<a class="arrow" href="#apply" data-pup="${esc(p.n)}">Ask about ${esc(p.n)} →</a>`:''}</div>${p.st==='Available'?`<a class="ft" href="#apply" data-ft="${esc(p.n)}" aria-label="Schedule a FaceTime with ${esc(p.n)}"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="6" width="13" height="12" rx="2.5"/><path d="M15.5 10.5l6-3.5v10l-6-3.5z"/></svg>Schedule a FaceTime</a>`:''}</article>`;
+const card=p=>`<article class="pup" data-open="${esc(p.n)}" tabindex="0" role="button" aria-label="See ${esc(p.n)}'s weights, photos and video"><div class="arch" style="background:${p.bg}">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.n)}, ${esc(p.col.toLowerCase())} puppy" loading="lazy"${p.pos?` style="object-position:${p.pos}"`:''}>`:`<svg viewBox="0 0 200 200" style="--fur:${p.fur};--fur2:${p.fur2};${p.mz?'--muzzle:'+p.mz:''}" role="img" aria-label="Illustration of ${esc(p.n)}"><use href="#pup"/></svg>`}</div><h3>${esc(p.n)}</h3><p class="meta">${p.breed?esc(p.breed)+' · ':''}${esc(p.sex)} · ${esc(p.size)} · ${esc(p.col)}${p.ready?' · ready now':''}</p>${p.price?`<p class="pprice">${esc(p.price)}</p>`:''}<p class="more">Weights, photos &amp; video →</p><div class="row"><span class="tag ${p.st==='Reserved'?'res':''}">${esc(p.st)}</span>${p.st==='Available'?`<a class="arrow" href="#apply" data-pup="${esc(p.n)}">Ask about ${esc(p.n)} →</a>`:''}</div>${p.st==='Available'?`<a class="ft" href="#apply" data-ft="${esc(p.n)}" aria-label="Schedule a FaceTime with ${esc(p.n)}"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="6" width="13" height="12" rx="2.5"/><path d="M15.5 10.5l6-3.5v10l-6-3.5z"/></svg>Schedule a FaceTime</a>`:''}</article>`;
 function drawQuick(){const q=PUPS.filter(p=>p.ready&&p.st==='Available');$('#qpups').innerHTML=q.length?q.map(card).join(''):`<div class="empty">No quick adoptions right now — <a href="#apply">join the waitlist</a> and we'll let you know when one opens up.</div>`}
 function drawPups(){
-  const list=PUPS.filter(p=>filter==='All'||p.size===filter||(filter==='Quick adoptions'&&p.ready));
-  $('#pups').innerHTML=list.length?list.map(card).join(''):`<div class="empty">No puppies in this group right now — <a href="#apply">join the waitlist</a>.</div>`;
+  $('#why-cp').hidden=breed!=='Cavapoo';$('#why-gd').hidden=breed!=='Goldendoodle';$('#litter-gd').hidden=breed==='Cavapoo';$('#litter-cp').hidden=breed!=='Cavapoo';
+  const list=PUPS.filter(p=>(breed==='All'||p.breed===breed)&&(filter==='All'||p.size===filter||(filter==='Quick adoptions'&&p.ready)));
+  $('#pups').innerHTML=list.length?list.map(card).join(''):`<div class="empty">${breed==='Cavapoo'?'No cavapoo puppies available yet. See all our <a href="#upcoming">upcoming litters</a>.':'No puppies in this group right now — <a href="#apply">join the waitlist</a>.'}</div>`;
 }
+$('#breeds').addEventListener('click',e=>{const b=e.target.closest('[data-b]');if(!b)return;breed=b.dataset.b;drawBreeds();drawPups()});
 $('#filters').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;filter=b.dataset.f;drawFilters();drawPups()});
 function drawFaq(){const q=$('#faqq').value.toLowerCase();const r=FAQ.filter(([a,b])=>(a+b).toLowerCase().includes(q));$('#faqs').innerHTML=r.length?r.map(([a,b])=>`<details><summary>${esc(a)}</summary><p>${esc(b)}</p></details>`).join(''):'<p>No matches — <a href="#apply">ask us directly</a>.</p>'}
 $('#faqq').addEventListener('input',drawFaq);
@@ -956,18 +952,158 @@ $('#appform').addEventListener('submit',e=>{
   $('#ferr').textContent='';$('#appform').style.display='none';$('#thanks').style.display='block';
 });
 
+
+// Past litters: add one line per litter. photo is optional (falls back to mom's photo).
+const LITTERS=[
+ {mom:'Quinny',dad:'',born:'',sortKey:'0000',momImg:'img/quinny.jpg?v=3',photo:'img/litters/qm-1.jpg',pups:[
+  {img:'img/litters/qm-1.jpg',label:''},
+  {img:'img/litters/qm-2.jpg',label:''},
+  {img:'img/litters/qm-3.jpg',label:''},
+  {img:'img/litters/qm-4.jpg',label:''},
+  {img:'img/litters/qm-5.jpg',label:''},
+  {img:'img/litters/qm-6.jpg',label:''},
+  {img:'img/litters/qm-7.jpg',label:''},
+  {img:'img/litters/qm-8.jpg',label:''},
+  {img:'img/litters/qm-9.jpg',label:''},
+  {img:'img/litters/qm-10.jpg',label:''},
+  {img:'img/litters/qm-11.jpg',label:''},
+  {img:'img/litters/qm-12.jpg',label:''},
+  {img:'img/litters/qm-13.jpg',label:''},
+  {img:'img/litters/qm-14.jpg',label:''},
+  {img:'img/litters/qm-15.jpg',label:''},
+  {img:'img/litters/qm-16.jpg',label:''},
+  {img:'img/litters/qm-17.jpg',label:''},
+  {img:'img/litters/qm-18.jpg',label:''},
+  {img:'img/litters/qm-19.jpg',label:''},
+  {img:'img/litters/qm-20.jpg',label:''},
+  {img:'img/litters/qm-21.jpg',label:''},
+  {img:'img/litters/qm-22.jpg',label:''},
+  {img:'img/litters/qm-23.jpg',label:''}],groups:[
+  {img:'img/litters/qm-g1.jpg',label:''},
+  {img:'img/litters/qm-g2.jpg',label:''},
+  {img:'img/litters/qm-g3.jpg',label:''}]},
+ {mom:'Rainy',dad:'',born:'',sortKey:'0000',momImg:'img/rainy.jpg',photo:'img/litters/rn-1.jpg',pups:[
+  {img:'img/litters/rn-1.jpg',label:''},
+  {img:'img/litters/rn-2.jpg',label:''},
+  {img:'img/litters/rn-3.jpg',label:''},
+  {img:'img/litters/rn-4.jpg',label:''},
+  {img:'img/litters/rn-5.jpg',label:''},
+  {img:'img/litters/rn-6.jpg',label:''},
+  {img:'img/litters/rn-7.jpg',label:''},
+  {img:'img/litters/rn-8.jpg',label:''},
+  {img:'img/litters/rn-9.jpg',label:''},
+  {img:'img/litters/rn-10.jpg',label:''},
+  {img:'img/litters/rn-11.jpg',label:''},
+  {img:'img/litters/rn-12.jpg',label:''},
+  {img:'img/litters/rn-13.jpg',label:''},
+  {img:'img/litters/rn-14.jpg',label:''},
+  {img:'img/litters/rn-15.jpg',label:''},
+  {img:'img/litters/rn-16.jpg',label:''},
+  {img:'img/litters/rn-17.jpg',label:''}]},
+ {mom:'Charlie',dad:'',born:'',sortKey:'0000',momImg:'img/charlie.jpg?v=5',photo:'img/litters/ch-1.jpg',pups:[
+  {img:'img/litters/ch-1.jpg',label:''},
+  {img:'img/litters/ch-2.jpg',label:''},
+  {img:'img/litters/ch-3.jpg',label:''},
+  {img:'img/litters/ch-4.jpg',label:''},
+  {img:'img/litters/ch-5.jpg',label:''},
+  {img:'img/litters/ch-6.jpg',label:''},
+  {img:'img/litters/ch-7.jpg',label:''},
+  {img:'img/litters/ch-8.jpg',label:''},
+  {img:'img/litters/ch-9.jpg',label:''},
+  {img:'img/litters/ch-10.jpg',label:''}]},
+ {mom:'Quinny',dad:'Roscoe',born:'',sortKey:'0000',momImg:'img/quinny.jpg?v=3',photo:'img/litters/qr-cover.jpg',coverLabel:'The boys',groups:[
+  {img:'img/litters/qr-girls.jpg',label:'The 4 girls · our Willow is on the far right'}]},
+ {mom:'Quinny',dad:'Charlie',born:'',sortKey:'0000',momImg:'img/quinny.jpg?v=3',photo:'img/litters/qc-cover.jpg',pups:[
+  {img:'img/litters/qc-1.jpg',label:'Boy · apricot & white blaze'},
+  {img:'img/litters/qc-3.jpg',label:'Boy · curly apricot'},
+  {img:'img/litters/qc-4.jpg',label:'Boy · red & white blaze'},
+  {img:'img/litters/qc-5.jpg',label:'Boy · navy plaid'},
+  {img:'img/litters/qc-6.jpg',label:'Boy · holiday plaid'},
+  {img:'img/litters/qc-7.jpg',label:'Boy · curly red, holiday plaid'},
+  {img:'img/litters/qc-8.jpg',label:'Boy · curly red, tan plaid'}]},
+ {mom:'Willow',dad:'Churro',born:'August 2026',sortKey:'2026-08',momImg:'img/willow.jpg',photo:'img/litters/wc-cover.jpg',pups:[
+  {img:'img/litters/wc-1.jpg',label:'Girl · polka-dot bow'},
+  {img:'img/litters/wc-2.jpg',label:'Boy · checkered collar'},
+  {img:'img/litters/wc-3.jpg',label:'Girl · pink bow'}]},
+ {mom:'Willow',dad:'Boomer',born:'November 2025',sortKey:'2025-11',momImg:'img/willow.jpg',photo:'img/litters/wb-cover.jpg',pups:[
+  {img:'img/litters/wb-1.jpg?v=2',label:'Floral bow'},
+  {img:'img/litters/wb-2.jpg',label:'Green collar'},
+  {img:'img/litters/wb-3.jpg',label:'Pink collar'}]},
+ {mom:'Millie Mae',dad:'Dax',born:'January 2025',sortKey:'2025-01',momImg:'img/millie-mae.jpg?v=2',photo:'img/litters/md-cover2.jpg',pups:[
+  {img:'img/litters/md-1.jpg',label:'Girl · checkered bow'},
+  {img:'img/litters/md-2.jpg',label:'Girl · leopard bow'},
+  {img:'img/litters/md-3.jpg',label:'Girl · polka-dot bow'},
+  {img:'img/litters/md-4.jpg',label:'Boy · blue collar'},
+  {img:'img/litters/md-5.jpg',label:'Boy · gingham collar'}]},
+ {mom:'Quinny',dad:'Bently',born:'November 2024',sortKey:'2024-11',momImg:'img/quinny.jpg?v=3',photo:'img/litters/qb-cover2.jpg',pups:[
+  {img:'img/litters/qb-1.jpg',label:'Girl · coral collar'},
+  {img:'img/litters/qb-2.jpg',label:'Girl · yellow collar'},
+  {img:'img/litters/qb-3.jpg?v=2',label:'Boy · cream bow tie'},
+  {img:'img/litters/qb-4.jpg?v=2',label:'Girl · teal collar'},
+  {img:'img/litters/qb-6.jpg',label:'Orange collar'},
+  {img:'img/litters/qb-7.jpg',label:'Black collar'},
+  {img:'img/litters/qb-9.jpg',label:'Khaki collar'},
+  {img:'img/litters/qb-10.jpg',label:'Girl · gingham collar'},
+  {img:'img/litters/qb-11.jpg',label:'White blaze'}]},
+ {mom:'Millie Mae',dad:'River',born:'May 2024',sortKey:'2024-05',momImg:'img/millie-mae.jpg?v=2',photo:'img/litters/mr-cover2.jpg',ratio:'1/1',pups:[
+  {img:'img/litters/mr-1.jpg',label:'Yellow collar'},
+  {img:'img/litters/mr-2.jpg',label:'Red & white'},
+  {img:'img/litters/mr-3.jpg',label:'Blue collar'},
+  {img:'img/litters/mr-4.jpg',label:'Black collar'},
+  {img:'img/litters/mr-5.jpg',label:'Pink ribbon'}]},
+ {mom:'Rainy',dad:'',born:'',sortKey:'0000',momImg:'img/rainy.jpg',photo:'img/litters/rn2-1.jpg',pups:[
+  {img:'img/litters/rn2-1.jpg',label:''},
+  {img:'img/litters/rn2-2.jpg',label:''},
+  {img:'img/litters/rn2-3.jpg',label:''},
+  {img:'img/litters/rn2-4.jpg',label:''},
+  {img:'img/litters/rn2-5.jpg',label:''},
+  {img:'img/litters/rn2-6.jpg',label:''},
+  {img:'img/litters/rn2-7.jpg',label:''}]},
+ {mom:'Willow',dad:'',born:'',sortKey:'0000',momImg:'img/willow.jpg',photo:'img/litters/wl-1.jpg',pups:[
+  {img:'img/litters/wl-1.jpg',label:''},
+  {img:'img/litters/wl-2.jpg',label:''},
+  {img:'img/litters/wl-3.jpg',label:''},
+  {img:'img/litters/wl-4.jpg',label:''}]}
+];
+function drawLitters(){
+  const moms=[...new Set(LITTERS.map(l=>l.mom))].sort();
+  const sel=$('#plmom');const cur=window.__plmom||sel.value||'All';window.__plmom=null;
+  const opts=moms.includes(cur)||cur==='All'?moms:[...moms,cur];
+  sel.innerHTML=['All',...opts].map(m=>`<option value="${esc(m)}"${m===cur?' selected':''}>${m==='All'?'All moms':esc(m)}</option>`).join('');
+  const show=sel.value==='All'?moms:[sel.value];
+  if(sel.value!=='All'&&!moms.includes(sel.value)){$('#pls').innerHTML=`<div class="empty" style="text-align:center">Photos of ${esc(sel.value)}'s previous puppies are coming soon.<div class="mgmore"><a class="btn mgwait" href="#apply" data-topic="Puppy application">Join the waitlist for ${esc(sel.value)}'s next litter →</a></div></div>`;return}
+  $('#pls').innerHTML=show.map(m=>{
+    const ls=LITTERS.filter(l=>l.mom===m).sort((a,b)=>b.sortKey.localeCompare(a.sortKey));
+    const imgs=[];ls.forEach(l=>{(l.pups||[]).forEach(p=>imgs.push({src:p.img,w:false}));(l.groups||[]).forEach(g=>imgs.push({src:g.img,w:true}));if(l.photo&&(l.groups||!l.pups))imgs.push({src:l.photo,w:true})});
+    return `<section class="mg"><div class="mgh"><img src="${esc(ls[0].momImg)}" alt="${esc(m)}"><div><span class="script">mom</span><h2>${esc(m)}'s puppies</h2></div></div><div class="mgg">${imgs.map((x,i)=>`<figure class="${x.w?'wide':''}${i>=10?' more':''}"><img src="${esc(x.src)}" alt="A puppy from ${esc(m)}" loading="lazy"></figure>`).join('')}</div><div class="mgmore">${imgs.length>10?`<button class="btn ghost" type="button" data-more="${imgs.length-10}">See more of ${esc(m)}'s puppies (${imgs.length-10})</button>`:''}${['Quinny','Rainy'].includes(m)?'':`<a class="btn mgwait" href="#apply" data-topic="Puppy application">Join the waitlist for ${esc(m)}'s next litter →</a>`}</div></section>`}).join('');
+}
+$('#plmom').addEventListener('change',drawLitters);
+document.addEventListener('click',e=>{const b=e.target.closest('.mgmore button');if(!b)return;const sec=b.closest('.mg');const open=sec.classList.toggle('open');const m=sec.querySelector('h2').textContent.replace("'s puppies","");b.textContent=open?'Show fewer':`See more of ${m}'s puppies (${b.dataset.more})`;if(!open)sec.scrollIntoView({behavior:'smooth',block:'start'})});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-plmom]');if(a){window.__plmom=a.dataset.plmom;drawLitters()}});
 const WEEKS=8;
+// Rough growth curve for small doodles/cavapoos: share of grown weight reached at each week of age (week 1-8).
+const GROW=[.065,.09,.12,.145,.17,.195,.22,.25];
+const predLb=(oz,i)=>oz/16/GROW[i];
+const sizeFor=lb=>lb<15?'Micro':lb<=20?'Toy':lb<25?'Toy to Mini':'Mini';
+function predBox(w){
+  let i=-1;w.forEach((v,k)=>{if(v!=null)i=k});
+  if(i<0)return '<p class="pnote">A predicted grown weight will show here once the first weekly weight is posted.</p>';
+  const ests=[i,i-1].filter(k=>k>=0&&w[k]!=null).map(k=>predLb(w[k],k));
+  const e=ests.reduce((a,b)=>a+b,0)/ests.length,sp=i<3?.25:i<6?.18:.13;
+  const lo=Math.max(1,Math.round(e*(1-sp))),hi=Math.round(e*(1+sp));
+  return `<div class="pred"><span class="script">predicted grown weight</span><div class="pbig">${lo}–${hi} lb</div><p>Most likely <b>${sizeFor(e)}</b> size, based on week ${i+1}'s weight. Early weeks are a rough guess, and the estimate gets steadier as more weights come in.</p></div>`;
+}
 function openPup(name){
   const p=PUPS.find(x=>x.n===name);if(!p)return;
   const w=(p.weights||[]).slice(0,WEEKS);const max=Math.max(1,...w.filter(v=>v!=null));
-  const rows=Array.from({length:WEEKS},(_,i)=>{const v=w[i];return `<div class="wrow"><span>Week ${i+1}</span><div class="wbar"><i style="width:${v!=null?Math.round(v/max*100):0}%"></i></div><b class="${v==null?'na':''}">${v!=null?esc(v)+' oz':'—'}</b></div>`}).join('');
+  const rows=Array.from({length:WEEKS},(_,i)=>{const v=w[i];return `<div class="wrow"><span>Week ${i+1}</span><div class="wbar"><i style="width:${v!=null?Math.round(v/max*100):0}%"></i></div><b class="${v==null?'na':''}">${v!=null?esc(v)+' oz':'—'}</b><em class="west">${v!=null?'≈ '+Math.round(predLb(v,i))+' lb grown':''}</em></div>`}).join('');
   const photos=(p.photos||[]);const slots=Math.max(8,photos.length);
   const gal=Array.from({length:slots},(_,i)=>photos[i]?`<div class="slot full"><img src="${esc(photos[i])}" alt="${esc(p.n)} photo ${i+1}" loading="lazy"></div>`:`<div class="slot">Photo coming soon</div>`).join('');
   const vids=(p.videos||[]);const vid=`<div class="gal">${Array.from({length:Math.max(8,vids.length)},(_,i)=>vids[i]?`<div class="slot full"><video src="${esc(vids[i])}" controls playsinline preload="metadata"></video></div>`:`<div class="slot">Video coming soon</div>`).join('')}</div>`;
   $('#dbox').innerHTML=`<button class="dclose" id="dclose" aria-label="Close">×</button>
   <div class="dtop"><div class="arch" style="background:${p.bg}">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.n)}">`:''}</div>
   <div><span class="script">meet</span><h2 id="dname">${esc(p.n)}</h2><p class="meta" style="color:var(--soft)">${esc(p.sex)} · ${esc(p.size)} · ${esc(p.col)}</p><p><span class="tag ${p.st==='Reserved'?'res':''}">${esc(p.st)}</span></p>${p.st==='Available'?`<div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn" href="#apply" data-pup="${esc(p.n)}">Ask about ${esc(p.n)} →</a><a class="btn ghost" href="#apply" data-ft="${esc(p.n)}"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="6" width="13" height="12" rx="2.5"/><path d="M15.5 10.5l6-3.5v10l-6-3.5z"/></svg>Schedule a FaceTime</a></div>`:''}</div></div>
-  <div class="dsec"><h3>First 8 weeks</h3><div class="wts">${rows}</div></div>
+  <div class="dsec"><h3>First 8 weeks</h3>${predBox(w)}<div class="wts">${rows}</div></div>
   <div class="dsec"><h3>Photos</h3><div class="gal">${gal}</div></div>
   <div class="dsec"><h3>Videos</h3>${vid}</div>`;
   $('#dlg').classList.add('on');document.body.style.overflow='hidden';$('#dclose').focus();
@@ -992,13 +1128,13 @@ lb.addEventListener('click',e=>{if(e.target===lb)close()});
 document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
 window.addEventListener('hashchange',close);}
 document.documentElement.classList.add('js');
-const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08,rootMargin:'0px 0px -6% 0px'}):null;
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -6% 0px'}):null;
 document.querySelectorAll('main .band:not(.hero) > .wrap, main .band > .letter').forEach(el=>el.classList.add('rv'));
 if(!io)document.querySelectorAll('.rv').forEach(el=>el.classList.add('in'));
 {const sl=document.getElementById('slim'),mb=document.getElementById('mbar'),hd=document.querySelector('header');
 const onS=()=>{const y=hd.getBoundingClientRect().bottom<0;sl.classList.toggle('show',y);sl.setAttribute('aria-hidden',!y);sl.querySelectorAll('a').forEach(a=>a.tabIndex=y?0:-1);mb.classList.toggle('show',y&&location.hash!=='#apply')};
 addEventListener('scroll',onS,{passive:true});addEventListener('hashchange',()=>setTimeout(onS,50));}
-const pages=['home','about','puppies','quick','training','our-dogs','process','pricing','stud','guardian','families','faq','apply','welcome'];
+const pages=['home','about','puppies','quick','upcoming','past-litters','training','our-dogs','process','pricing','stud','guardian','families','faq','apply'];
 function route(){
   const h=location.hash.slice(1),cur=pages.includes(h)?h:'home';
   document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id==='p-'+cur));
@@ -1010,7 +1146,7 @@ function route(){
 }
 window.addEventListener('hashchange',route);
 $('#yr').textContent=new Date().getFullYear();
-drawFilters();drawPups();drawQuick();drawFaq();route();
+drawLitters();drawBreeds();drawFilters();drawPups();drawQuick();drawFaq();route();
 }
 </script>
 </body>
